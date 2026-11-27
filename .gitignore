@@ -1,0 +1,20 @@
+# 密钥与虚拟环境绝对不要进仓库
+.env
+.env.local
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行日志（仓库里只留成稿，不留日志）
+logs/
+*.log
+
+# macOS 垃圾
+.DS_Store
+
+# 本地预览截图
+briefings/*.png

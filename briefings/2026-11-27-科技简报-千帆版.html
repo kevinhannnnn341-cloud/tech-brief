@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科技前沿简报 · 2026-11-27</title>
+<style>:root{
+  --ink:#15181d; --ink-soft:#4a5158; --ink-faint:#8b929b;
+  --bg:#fdfcfa; --card:#ffffff; --line:#e8e6e1; --accent:#0f69c4;
+  --quote-bg:#f5f3ef; --chip-bg:#f0eee9; --mark:#fff3c4;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#e8eaed; --ink-soft:#b0b6bd; --ink-faint:#7b8189;
+    --bg:#14161a; --card:#1b1e23; --line:#2b2f36; --accent:#63a8ff;
+    --quote-bg:#1e2228; --chip-bg:#242830; --mark:#4a3d10;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:17px; line-height:1.95; letter-spacing:.01em;
+  text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:780px; margin:0 auto; padding:64px 32px 120px}
+h1{
+  font-size:30px; line-height:1.35; margin:0 0 26px; letter-spacing:-.01em;
+  font-weight:700; padding-bottom:22px; border-bottom:2px solid var(--ink);
+}
+h2{
+  font-size:22px; line-height:1.4; margin:64px 0 22px; font-weight:700;
+  padding-left:15px; border-left:4px solid var(--accent); letter-spacing:.01em;
+}
+h3{
+  font-size:18px; line-height:1.55; margin:34px 0 8px; font-weight:650;
+  color:var(--ink);
+}
+p{margin:10px 0; text-align:justify}
+ul{list-style:none; margin:8px 0 4px; padding:0}
+li{
+  position:relative; margin:9px 0; padding-left:20px;
+  text-align:justify; color:var(--ink-soft);
+}
+li::before{
+  content:""; position:absolute; left:2px; top:.72em;
+  width:7px; height:2px; background:var(--ink-faint); border-radius:2px;
+}
+li strong{color:var(--ink); font-weight:650}
+.src{
+  margin:9px 0 0; font-size:14px; color:var(--ink-faint); text-align:left;
+}
+.src a{
+  display:inline-block; margin-left:2px; padding:2px 11px;
+  background:var(--chip-bg); border-radius:999px;
+  color:var(--ink-soft); text-decoration:none; font-size:13.5px;
+  transition:background .15s ease,color .15s ease;
+}
+.src a:hover{background:var(--accent); color:#fff}
+blockquote{
+  margin:26px 0; padding:15px 18px; background:var(--quote-bg);
+  border-radius:8px; font-size:14.5px; line-height:1.8; color:var(--ink-soft);
+}
+blockquote p{margin:3px 0; text-align:left}
+blockquote strong{color:var(--ink-soft)}
+hr{border:none; height:1px; background:var(--line); margin:52px 0}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--accent)}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.88em;
+  background:var(--chip-bg); padding:1.5px 6px; border-radius:4px;
+}
+strong{font-weight:650}
+@media (max-width:640px){
+  .wrap{padding:36px 20px 80px}
+  body{font-size:16.5px; line-height:1.9}
+  h1{font-size:25px} h2{font-size:20px; margin-top:44px}
+}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>科技前沿简报 · 2026-11-27</h1>
+  <blockquote><p>生成时间：2026-11-27 23:06（北京时间）　｜　信源：12/16 个可用　｜　素材：原始 121 条 → 去重后 45 条　｜　编译模型：qianfan / qwen3.5-397b-a17b（ernie 与 deepseek 因账户欠费被拒）　｜　Temperature 0.1</p></blockquote>
+  <h2>一、大模型与人工智能</h2>
+  <h3>1. OpenAI 修复 GPT-6.2 计费漏洞并调整用量限制</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 修复定价错误后，GPT-6.2 Astra 用户触及限额速度加快 40%，并向订阅者提供额外重置及免费 Fast Mode 至年底。</li>
+    <li><strong>为什么重要</strong>：计费逻辑修正直接改变高频用户的实际可用额度与成本结构。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>2. Anthropic CEO 回应“放弃人类控制权”指控</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Anthropic CEO Dario Amodei 公开驳斥关于其主张将人类代理权让渡给 AI 的指责，称该说法荒谬。</li>
+    <li><strong>为什么重要</strong>：在自动化研发加速背景下，头部实验室创始人需明确界定人机控制边界以应对舆论压力。</li>
+  </ul>
+  <p class="src">原文：<a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a></p>
+  <h3>3. SAP 计划裁员至少 1 万人转向 AI</h3>
+  <ul>
+    <li><strong>做了什么</strong>：SAP 计划作为 AI 重组的一部分裁减至少 10,000 个岗位。</li>
+    <li><strong>为什么重要</strong>：传统企业软件巨头通过大规模人员结构调整来适配 AI 战略转型。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>4. 商汤大装置获 Token 工厂智算能力最高评级</h3>
+  <ul>
+    <li><strong>做了什么</strong>：商汤大装置 Token 工厂获得中国信通院“全栈服务型·领先级”评级认证。</li>
+    <li><strong>为什么重要</strong>：这是全国首批首家获此评级的设施，标志着其智算服务能力通过官方权威评估。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/11/513346.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h3>5. 钛动科技与腾讯云达成战略合作</h3>
+  <ul>
+    <li><strong>做了什么</strong>：钛动科技与腾讯云宣布战略合作，旨在利用 AI 技术拓展企业全球增长空间。</li>
+    <li><strong>为什么重要</strong>：营销科技企业云厂商结合，试图通过 AI 解决出海业务的具体增长问题。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/11/513194.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h3>6. Z.AI 与 Moonshot AI 转向 Google 和 Meta 获取训练数据</h3>
+  <ul>
+    <li><strong>做了什么</strong>：因 OpenAI 和 Anthropic 关闭数据访问，Z.AI 和 Moonshot AI 推迟旗舰模型发布并转向 Google 和 Meta 寻找新数据源。</li>
+    <li><strong>为什么重要</strong>：数据源封锁迫使中国 AI 开发商调整供应链，可能影响下一代模型的迭代节奏。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h2>二、AI 智能体与自动化</h2>
+  <h3>1. DoorDash 利用 AI 智能体优化杂货复购延迟</h3>
+  <ul>
+    <li><strong>做了什么</strong>：DoorDash 部署 AI 智能体将生鲜杂货复购决策延迟从 16 秒降低至 2 秒。</li>
+    <li><strong>为什么重要</strong>：具体业务场景下，智能体显著缩短了用户交互到执行的时间窗口。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">InfoQ 中文</a></p>
+  <h3>2. JioHotstar 测试六种 AI 编码智能体知识库方案</h3>
+  <ul>
+    <li><strong>做了什么</strong>：JioHotstar 测试六种为 AI 编码智能体加装知识库的方案，发现文件搜索依然表现最佳。</li>
+    <li><strong>为什么重要</strong>：实验表明盲目增加知识库未必提升效率，特定场景下传统文件搜索仍具优势。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">InfoQ 中文</a></p>
+  <h3>3. 20 个 AI Agents 组队刷新 ClickBench 成绩</h3>
+  <ul>
+    <li><strong>做了什么</strong>：20 个 AI Agents 协作在 4 天内运行 350 次实验，使 Quickwit 查询总耗时降低 31%（最高降 87%）。</li>
+    <li><strong>为什么重要</strong>：多智能体协作模式在数据库性能调优任务中展现出超越单体的实验效率。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/11/513163.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h3>4. Dante Security 获 1000 万美元种子轮融资</h3>
+  <ul>
+    <li><strong>做了什么</strong>：专注于监控组织内 AI 智能体活动的平台 Dante Security 完成由 NFX 领投的 1000 万美元种子轮融资。</li>
+    <li><strong>为什么重要</strong>：资本开始关注自主智能体规模化应用后的行为可见性与安全管控需求。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.techmeme.com/261126/p27#a261126p27" target="_blank" rel="noopener noreferrer">Techmeme</a></p>
+  <h3>5. 蚂蚁灵波发布 LingBot-Map 2.0 模型</h3>
+  <ul>
+    <li><strong>做了什么</strong>：蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0，支持模型自行修正空间记忆以提高建图精度。</li>
+    <li><strong>为什么重要</strong>：端侧机器人具备自我修正地图的能力，降低了对外部高精度先验地图的依赖。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/11/513211.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h2>三、开发者福利与免费资源</h2>
+  <h3>1. OpenRouter 上线多款免费大模型 API</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenRouter 提供 particle-ai/particle-1:free（1049K 上下文）、baidu/ernie-5.5-flash-preview:free（1024K 上下文）及三款 NVIDIA Nemotron 免费模型（均为 1000K 上下文）。</li>
+    <li><strong>为什么重要</strong>：开发者可直接调用长上下文免费模型进行原型验证，降低测试成本。</li>
+  </ul>
+  <p class="src">原文：<a href="https://openrouter.ai/particle-ai/particle-1" target="_blank" rel="noopener noreferrer">OpenRouter 统计</a></p>
+  <h3>2. OpenAI 与 Cisco 开源系统运行时 Shirudo</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 与 Cisco 联合推出开源 Linux 运行时 Shirudo，用于在滚动更新补丁时保护运行中系统。</li>
+    <li><strong>为什么重要</strong>：提供了新的开源工具链选项，帮助团队在不中断服务的情况下实施系统维护。</li>
+  </ul>
+  <p class="src">原文：<a href="https://openai.com/index/introducing-shirudo" target="_blank" rel="noopener noreferrer">OpenAI News</a></p>
+  <h3>3. 安卓端开源 LLM 聊天工具 Agora 发布</h3>
+  <ul>
+    <li><strong>做了什么</strong>：少数派推荐开源 Android 应用 Agora，支持用户通过 API 调用自有大模型并获得类似商业客户端的体验。</li>
+    <li><strong>为什么重要</strong>：为安卓开发者提供了本地化、可定制的大模型交互界面开源方案。</li>
+  </ul>
+  <p class="src">原文：<a href="https://sspai.com/post/116773" target="_blank" rel="noopener noreferrer">少数派</a></p>
+  <h2>四、前沿硬科技</h2>
+  <h3>1. Nvidia 暂停向东南亚四国发货服务器</h3>
+  <ul>
+    <li><strong>做了什么</strong>：受美国出口管制收紧影响，Nvidia 通知合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发货服务器。</li>
+    <li><strong>为什么重要</strong>：出口管制范围扩大至东南亚中转地，直接影响全球 AI 算力硬件的物流与交付网络。</li>
+  </ul>
+  <p class="src">原文：<a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a></p>
+  <h3>2. FCC 批准 SpaceX 部署百万颗轨道 AI 数据中心卫星</h3>
+  <ul>
+    <li><strong>做了什么</strong>：FCC 授权 SpaceX 部署多达 100 万颗搭载 AI 芯片的&quot;Starmind&quot;卫星，计划 2027 年首发，2040 年全面建成轨道数据中心。</li>
+    <li><strong>为什么重要</strong>：监管机构正式放行太空 AI 基础设施构想，标志着算力部署从地面延伸至轨道层面。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers" target="_blank" rel="noopener noreferrer">The Verge AI</a></p>
+  <hr>
+  <blockquote><p>⚠️ 自动校验提示（由脚本生成，非模型输出）：</p><p>- 出现未抓取的来源名：OpenRouter 统计</p></blockquote>
+  <hr>
+  <h2>附：本次素材来源统计</h2>
+  <ul>
+    <li>The Decoder：8 条</li>
+    <li>Techmeme：6 条</li>
+    <li>量子位：6 条</li>
+    <li>TechCrunch AI：6 条</li>
+    <li>The Verge AI：5 条</li>
+    <li>少数派：4 条</li>
+    <li>InfoQ 中文：3 条</li>
+    <li>Hacker News (100+ pts)：2 条</li>
+    <li>Ars Technica：2 条</li>
+    <li>IEEE Spectrum AI：1 条</li>
+    <li>MIT Tech Review：1 条</li>
+    <li>OpenAI News：1 条</li>
+    <li>OpenRouter 免费模型：6 个（实时价格接口）</li>
+  </ul>
+  <blockquote><p>抓取窗口：最近 48 小时（福利类 168 小时）｜ 去重阈值 0.82｜ 单源上限 8 条｜ 总量上限 45 条</p><p>原始素材留档：<code>data/raw-2026-11-27.json</code></p></blockquote>
+</div>
+</body>
+</html>

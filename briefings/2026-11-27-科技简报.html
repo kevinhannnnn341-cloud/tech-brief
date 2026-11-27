@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科技前沿简报 · 2026-11-27</title>
+<style>:root{
+  --ink:#15181d; --ink-soft:#4a5158; --ink-faint:#8b929b;
+  --bg:#fdfcfa; --card:#ffffff; --line:#e8e6e1; --accent:#0f69c4;
+  --quote-bg:#f5f3ef; --chip-bg:#f0eee9; --mark:#fff3c4;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#e8eaed; --ink-soft:#b0b6bd; --ink-faint:#7b8189;
+    --bg:#14161a; --card:#1b1e23; --line:#2b2f36; --accent:#63a8ff;
+    --quote-bg:#1e2228; --chip-bg:#242830; --mark:#4a3d10;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:17px; line-height:1.95; letter-spacing:.01em;
+  text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:780px; margin:0 auto; padding:64px 32px 120px}
+h1{
+  font-size:30px; line-height:1.35; margin:0 0 26px; letter-spacing:-.01em;
+  font-weight:700; padding-bottom:22px; border-bottom:2px solid var(--ink);
+}
+h2{
+  font-size:22px; line-height:1.4; margin:64px 0 22px; font-weight:700;
+  padding-left:15px; border-left:4px solid var(--accent); letter-spacing:.01em;
+}
+h3{
+  font-size:18px; line-height:1.55; margin:34px 0 8px; font-weight:650;
+  color:var(--ink);
+}
+p{margin:10px 0; text-align:justify}
+ul{list-style:none; margin:8px 0 4px; padding:0}
+li{
+  position:relative; margin:9px 0; padding-left:20px;
+  text-align:justify; color:var(--ink-soft);
+}
+li::before{
+  content:""; position:absolute; left:2px; top:.72em;
+  width:7px; height:2px; background:var(--ink-faint); border-radius:2px;
+}
+li strong{color:var(--ink); font-weight:650}
+.src{
+  margin:9px 0 0; font-size:14px; color:var(--ink-faint); text-align:left;
+}
+.src a{
+  display:inline-block; margin-left:2px; padding:2px 11px;
+  background:var(--chip-bg); border-radius:999px;
+  color:var(--ink-soft); text-decoration:none; font-size:13.5px;
+  transition:background .15s ease,color .15s ease;
+}
+.src a:hover{background:var(--accent); color:#fff}
+blockquote{
+  margin:26px 0; padding:15px 18px; background:var(--quote-bg);
+  border-radius:8px; font-size:14.5px; line-height:1.8; color:var(--ink-soft);
+}
+blockquote p{margin:3px 0; text-align:left}
+blockquote strong{color:var(--ink-soft)}
+hr{border:none; height:1px; background:var(--line); margin:52px 0}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--accent)}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.88em;
+  background:var(--chip-bg); padding:1.5px 6px; border-radius:4px;
+}
+strong{font-weight:650}
+@media (max-width:640px){
+  .wrap{padding:36px 20px 80px}
+  body{font-size:16.5px; line-height:1.9}
+  h1{font-size:25px} h2{font-size:20px; margin-top:44px}
+}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>科技前沿简报 · 2026-11-27</h1>
+  <blockquote><p>生成时间：2026-11-27 22:59（北京时间）　｜　信源：12/16 个可用　｜　素材：原始 121 条 → 去重后 45 条　｜　编译模型：gemini / gemini-3.6-flash　｜　Temperature 0.1</p></blockquote>
+  <h2>一、大模型与人工智能</h2>
+  <h3>1. OpenAI 修复 GPT-6.2 计费错误并调整上限</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 修复了导致 GPT-6.2 计费异常的漏洞，使用户触发 Astra 与 Sol 模式用量上限的速度分别提升 40% 和 25%，并为此向订阅用户发放补救重置额度。</li>
+    <li><strong>为什么重要</strong>：直接影响高频订阅用户与开发者在 API 及客户端上的实际额度消耗速率。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>2. Anthropic CEO 公开驳斥“AI 掌控人类”质疑</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Anthropic CEO Dario Amodei 公开回应员工与行业质疑，明确表示“让 AI 掌控社会治理是一个坏主意”，并指责相关指控毫无根据。（注：已合并相关报道，保留单一信源）</li>
+    <li><strong>为什么重要</strong>：回应了业内关于模型自主性演进与人类监管控制权的争议。</li>
+  </ul>
+  <p class="src">原文：<a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a></p>
+  <h3>3. Z.AI 与 Moonshot AI 转向 Google 和 Meta 获取数据</h3>
+  <ul>
+    <li><strong>做了什么</strong>：在 OpenAI 和 Anthropic 封锁数据获取通道后，国内模型开发商 Z.AI 与 Moonshot AI 延迟了下一代旗舰模型计划，并转向寻求 Google 与 Meta 的数据源。</li>
+    <li><strong>为什么重要</strong>：反映出跨国模型数据切断后，大模型厂商在训练数据获取路径上的策略调整。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>4. 美国 42 州检察长联名阻止 Character.AI 出售用户聊天数据</h3>
+  <ul>
+    <li><strong>做了什么</strong>：美国 42 个州的检察长提交联合诉求，阻止正在进行破产重组的 Character.AI 拍卖超过 2100 万名用户的私密对话历史。</li>
+    <li><strong>为什么重要</strong>：为生成式 AI 平台在破产清算过程中的对话隐私保护明确了监管干预先例。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats" target="_blank" rel="noopener noreferrer">The Verge AI</a></p>
+  <h3>5. 纽约州通过法律禁令未来 5 年禁止销售 AI 儿童玩具</h3>
+  <ul>
+    <li><strong>做了什么</strong>：纽约州根据第三方研究揭示的安全与心理发育隐患，正式通过立法在未来 5 年内禁止销售具备对话能力的 AI 玩具。</li>
+    <li><strong>为什么重要</strong>：成为首个针对具备生成式 AI 功能的硬件消费品出台严格年龄安全禁令的地区。</li>
+  </ul>
+  <p class="src">原文：<a href="https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a></p>
+  <h2>二、AI 智能体与自动化</h2>
+  <h3>1. DoorDash 部署 AI Agent 将复购延迟降至 2 秒</h3>
+  <ul>
+    <li><strong>做了什么</strong>：DoorDash 通过上线自研 AI Agent 系统，将用户生鲜杂货复购流程的系统处理延迟从 16 秒降至 2 秒。</li>
+    <li><strong>为什么重要</strong>：展示了 AI Agent 在复杂电商交易链路中直接优化高并发交互性能的实际效果。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">InfoQ 中文</a></p>
+  <h3>2. Dante Security 完成 1000 万美元种子轮融资</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Dante Security 完成由 NFX 领投的 1000 万美元种子轮融资，用于构建监控企业内部自主 AI Agent 行为及其关联员工安全的管控平台。</li>
+    <li><strong>为什么重要</strong>：针对企业内部 Agent 权限滥用与行为审计需求提供了专门的合规监控方案。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.techmeme.com/261126/p27#a261126p27" target="_blank" rel="noopener noreferrer">Techmeme</a></p>
+  <h3>3. Microsoft 披露 ARTEX 自动化攻防 AI 框架架构</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Microsoft 发布技术报告，公布了 ARTEX AI 框架的技术细节，该框架利用专业 Agent 实现了无人工参与的高自动化网络攻击流程。</li>
+    <li><strong>为什么重要</strong>：揭示了安全领域利用多 Agent 自动化协同进行网络威胁防范的风险演进。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>4. 20 个 AI Agents 组队完成数据库性能自动化调优</h3>
+  <ul>
+    <li><strong>做了什么</strong>：开发者部署 20 个 AI Agents 组成自动化团队，在 4 天内运行 350 次实验，使 Quickwit 数据库查询耗时最高降低 87%。</li>
+    <li><strong>为什么重要</strong>：验证了多 Agent 协同体系在基础软件工程调优与测试验证中的高效可行性。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/11/513163.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h2>三、开发者福利与免费资源</h2>
+  <h3>1. OpenAI 与 Cisco 联合开源 Shirudo 运行防护工具</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 与 Cisco 共同开源针对 Linux 系统的运行时防护工具 Shirudo，协助运维团队在部署安全补丁期间保护运行中的系统。</li>
+    <li><strong>为什么重要</strong>：为 Linux 服务器与基础设施运维人员提供了由官方支持的安全防护开源组件。</li>
+  </ul>
+  <p class="src">原文：<a href="https://openai.com/index/introducing-shirudo" target="_blank" rel="noopener noreferrer">OpenAI News</a></p>
+  <h3>2. Baidu 推出 ERNIE-5.5-Flash-Preview 免费 API 模型</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenRouter 平台上线 Baidu ERNIE-5.5-Flash-Preview 免费模型（模型 ID：<code>baidu/ernie-5.5-flash-preview:free</code>），提供 1024K 上下文长度且免费使用。</li>
+    <li><strong>为什么重要</strong>：降低了开发者在长上下文文本处理任务中的 API 基础调用成本。</li>
+  </ul>
+  <p class="src">原文：<a href="https://openrouter.ai/baidu/ernie-5.5-flash-preview" target="_blank" rel="noopener noreferrer">OpenRouter</a></p>
+  <h3>3. NVIDIA 上线 Nemotron 3.5 Super VL 免费调用额度</h3>
+  <ul>
+    <li><strong>做了什么</strong>：NVIDIA 在 OpenRouter 平台开通 Nemotron 3.5 Super VL 免费模型（模型 ID：<code>nvidia/nemotron-3.5-super-vl:free</code>），支持 1000K 上下文窗口。</li>
+    <li><strong>为什么重要</strong>：为开发者测试百万 Token 级别的多模态交互任务提供了零成本接入方案。</li>
+  </ul>
+  <p class="src">原文：<a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl" target="_blank" rel="noopener noreferrer">OpenRouter</a></p>
+  <h3>4. 双内核浏览器 Yab 正式开源发布</h3>
+  <ul>
+    <li><strong>做了什么</strong>：开发者发布开源浏览器 Yab，继承 Arc 浏览器的交互架构并针对 AI 工具的调用习惯进行界面适配。</li>
+    <li><strong>为什么重要</strong>：为偏好轻量交互与 AI 辅助办公的用户提供了开源免费的桌面浏览器选项。</li>
+  </ul>
+  <p class="src">原文：<a href="https://sspai.com/post/119310" target="_blank" rel="noopener noreferrer">少数派</a></p>
+  <h2>四、前沿硬科技</h2>
+  <h3>1. Nvidia 叫停向东南亚四国发运服务器</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Nvidia 已向 Dell 和 Supermicro 等合作伙伴发出通知，暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器。（注：已合并相关报道，保留单一信源）</li>
+    <li><strong>为什么重要</strong>：表明美国围绕高端 AI 算力芯片的出口转运监管措施在东南亚地区全面升级。</li>
+  </ul>
+  <p class="src">原文：<a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a></p>
+  <h3>2. SpaceX 获 FCC 批准部署 100 万颗太空算力卫星</h3>
+  <ul>
+    <li><strong>做了什么</strong>：美国 FCC 正式批准 SpaceX 部署最多 100 万颗搭载 AI 芯片的 Starmind 卫星，用于构建太空轨道数据中心。（注：已合并相关报道，保留单一信源）</li>
+    <li><strong>为什么重要</strong>：这是全球首个获得监管机构审批通过的超大规模离岸/太空算力星座计划。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers" target="_blank" rel="noopener noreferrer">The Verge AI</a></p>
+  <h3>3. 蚂蚁灵波发布 LingBot-Map 2.0 原生三维重建模型</h3>
+  <ul>
+    <li><strong>做了什么</strong>：蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0，支持在端侧设备上直接运行并具备自动修正“空间记忆”的能力。</li>
+    <li><strong>为什么重要</strong>：提升了机器人与具身智能设备在动态环境下的实时建图与定位精度。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/11/513211.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <hr>
+  <blockquote><p>⚠️ 自动校验提示（由脚本生成，非模型输出）：</p><p>- 命中空泛套话：全面升级</p></blockquote>
+  <hr>
+  <h2>附：本次素材来源统计</h2>
+  <ul>
+    <li>The Decoder：8 条</li>
+    <li>Techmeme：6 条</li>
+    <li>量子位：6 条</li>
+    <li>TechCrunch AI：6 条</li>
+    <li>The Verge AI：5 条</li>
+    <li>少数派：4 条</li>
+    <li>InfoQ 中文：3 条</li>
+    <li>Hacker News (100+ pts)：2 条</li>
+    <li>Ars Technica：2 条</li>
+    <li>IEEE Spectrum AI：1 条</li>
+    <li>MIT Tech Review：1 条</li>
+    <li>OpenAI News：1 条</li>
+    <li>OpenRouter 免费模型：6 个（实时价格接口）</li>
+  </ul>
+  <blockquote><p>抓取窗口：最近 48 小时（福利类 168 小时）｜ 去重阈值 0.82｜ 单源上限 8 条｜ 总量上限 45 条</p><p>原始素材留档：<code>data/raw-2026-11-27.json</code></p></blockquote>
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  macOS launchd 定时任务模板（比 cron 更适合笔记本：关机/睡眠错过时间后，开机会补跑一次）
+  使用步骤：
+    1. 把下面两处 /Users/guogong/Doubao/chats/2026-11-27/new-chat-1 换成你的真实项目路径（如果一致就不用改）
+    2. 改 StartCalendarInterval 的 Hour/Minute 到你想要的时间
+    3. 保存为 ~/Library/LaunchAgents/com.guogong.techbrief.plist
+    4. launchctl load ~/Library/LaunchAgents/com.guogong.techbrief.plist
+    5. 立刻试跑一次：launchctl start com.guogong.techbrief
+    6. 取消：launchctl unload ~/Library/LaunchAgents/com.guogong.techbrief.plist
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.guogong.techbrief</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/guogong/Doubao/chats/2026-11-27/new-chat-1/run_daily.sh</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/guogong/Doubao/chats/2026-11-27/new-chat-1</string>
+
+    <!-- 每天凌晨 1:00 跑一次（本机时区） -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>1</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/guogong/Doubao/chats/2026-11-27/new-chat-1/logs/launchd.out</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/guogong/Doubao/chats/2026-11-27/new-chat-1/logs/launchd.err</string>
+</dict>
+</plist>

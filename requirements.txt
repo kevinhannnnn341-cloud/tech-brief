@@ -1,0 +1,14 @@
+# 每日科技简报 - Python 依赖（需要 Python 3.12）
+#
+# 【本机安装】（macOS，注意 --only-binary=:all:）
+#   /usr/local/bin/python3.12 -m venv .venv
+#   ./.venv/bin/python3.12 -m pip install -r requirements.txt --only-binary=:all:
+#   加 --only-binary=:all: 是因为不加的话 pip 会去源码编译 cryptography 而失败；
+#   强制用预编译 wheel 即可绕开。
+#
+# 【云端安装】（GitHub Actions / ubuntu，不需要那个参数）
+#   pip install -r requirements.txt
+#   ubuntu 上有现成 wheel，不会触发源码编译，写死 --only-binary 反而可能装不上。
+feedparser>=6.0.10
+requests>=2.31.0
+google-genai>=1.0.0
