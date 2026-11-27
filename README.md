@@ -213,3 +213,9 @@ Finder 里选中任意一个 `.md` 文件 → 右键「显示简介」→ 展开
 - 推送模块：`notify_push.py`（`PUSHPLUS_TOKEN` / `FEISHU_WEBHOOK` / `PUBLIC_URL`，没配就静默跳过）
 
 云端和本地可以同时存在：本地 launchd 那条（01:00）继续留着随时可用，云端这条负责兜底。
+
+**已部署地址**
+
+- 仓库：https://github.com/kevinhannnnn341-cloud/tech-brief
+- 手机阅读（加到主屏当 App 用）：https://kevinhannnnn341-cloud.github.io/tech-brief/
+- 每天北京时间 08:30 由 GitHub 服务器自动生成并提交，无需开机、无需 v2ray
