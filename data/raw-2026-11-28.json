@@ -1,14 +1,50 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T00:01:04.002337+08:00",
+  "generated_at": "2026-11-28T00:36:35.125215+08:00",
   "stats": {
     "sources_total": 29,
-    "sources_ok": 22,
-    "raw_count": 298,
-    "after_dedup": 296,
+    "sources_ok": 21,
+    "raw_count": 280,
+    "after_dedup": 278,
     "final_count": 60
   },
   "items": [
+    {
+      "source": "Techmeme",
+      "priority": 2,
+      "title": "SAP confirms a cybersecurity incident; report: hackers obtained its staffers' authentication tokens, letting them copy and alter source code stored on GitHub (Eduard Kovacs/SecurityWeek)",
+      "link": "https://www.techmeme.com/261127/p9#a261127p9",
+      "summary": "Eduard Kovacs / SecurityWeek : SAP confirms a cybersecurity incident; report: hackers obtained its staffers' authentication tokens, letting them copy and alter source code stored on GitHub SAP has detected suspicious activity on GitHub, whe",
+      "published": "2026-11-27T16:35:08+00:00",
+      "date_text": "2026-11-28 00:35",
+      "freeware_hit": false,
+      "board": "",
+      "score": 6
+    },
+    {
+      "source": "Phys.org",
+      "priority": 5,
+      "title": "Q&A: What matters most to homeowners facing flooding?",
+      "link": "https://phys.org/news/2026-11-qa-homeowners.html",
+      "summary": "The annual amount of precipitation and the frequency of extreme events have increased in Pennsylvania in recent decades, and both are expected to continue increasing, leading to a higher flood risk. Most climate risk studies, however, refle",
+      "published": "2026-11-27T16:20:15+00:00",
+      "date_text": "2026-11-28 00:20",
+      "freeware_hit": false,
+      "board": "其他科技创新",
+      "score": 3
+    },
+    {
+      "source": "Phys.org",
+      "priority": 5,
+      "title": "Lizards build complex teeth differently from humans",
+      "link": "https://phys.org/news/2026-11-lizards-complex-teeth-differently-humans.html",
+      "summary": "Researchers from the Institute of Biotechnology, part of the Helsinki Institute of Life Science (HiLIFE) at the University of Helsinki, have shown how evolution can produce similarly complex tooth shapes through very different biological me",
+      "published": "2026-11-27T16:20:01+00:00",
+      "date_text": "2026-11-28 00:20",
+      "freeware_hit": false,
+      "board": "其他科技创新",
+      "score": 3
+    },
     {
       "source": "InfoQ 中文",
       "priority": 4,
@@ -20,6 +56,54 @@
       "freeware_hit": false,
       "board": "",
       "score": 8
+    },
+    {
+      "source": "Phys.org",
+      "priority": 5,
+      "title": "Why fertile male killifish outlive their peers",
+      "link": "https://phys.org/news/2026-11-fertile-male-killifish-outlive-peers.html",
+      "summary": "Why do some individuals of the same species live significantly longer than others? In evolutionary biology and aging research, this question is often linked to a trade-off between reproduction and survival. The underlying idea is that energ",
+      "published": "2026-11-27T16:10:03+00:00",
+      "date_text": "2026-11-28 00:10",
+      "freeware_hit": false,
+      "board": "其他科技创新",
+      "score": 3
+    },
+    {
+      "source": "CNBC",
+      "priority": 3,
+      "title": "It’s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
+      "link": "https://www.cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html",
+      "summary": "A wide swath of consumer products are becoming less reliable and durable, even as their prices rise, research shows.",
+      "published": "2026-11-27T16:08:10+00:00",
+      "date_text": "2026-11-28 00:08",
+      "freeware_hit": false,
+      "board": "国际时政财经",
+      "score": 3
+    },
+    {
+      "source": "The Decoder",
+      "priority": 3,
+      "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
+      "link": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
+      "summary": "Hackers breached the US Air Force's flagship cloud platform. The article Hackers breached the US Air Force s flagship Cloud One platform, report says appeared first on The Decoder .",
+      "published": "2026-11-27T16:06:43+00:00",
+      "date_text": "2026-11-28 00:06",
+      "freeware_hit": false,
+      "board": "",
+      "score": 3
+    },
+    {
+      "source": "The Decoder",
+      "priority": 3,
+      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+      "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+      "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct",
+      "published": "2026-11-27T16:05:23+00:00",
+      "date_text": "2026-11-28 00:05",
+      "freeware_hit": false,
+      "board": "",
+      "score": 10
     },
     {
       "source": "Phys.org",
@@ -46,6 +130,18 @@
       "score": 4
     },
     {
+      "source": "界面新闻",
+      "priority": 4,
+      "title": "美股存储芯片股集体走强：闪迪涨近14%，铠侠ADR涨超15%",
+      "link": "https://www.jiemian.com/article/15385476.html",
+      "summary": "美股半导体板块反弹，费城半导体指数上涨3.01%，报9038.69点。存储芯片股表现强势，闪迪上涨13.63%，铠侠ADR上涨15.53%，美光科技上涨6.01%，SK海力士上涨5.28%，西部数据上涨5.24%，希捷科技上涨5.54%。",
+      "published": "2026-11-27T15:50:06+00:00",
+      "date_text": "2026-11-27 23:50",
+      "freeware_hit": false,
+      "board": "国内时政财经",
+      "score": 6
+    },
+    {
       "source": "CNBC",
       "priority": 3,
       "title": "'The Traitors' ended with a $246,300 prize—here's who won and what they told us about spending it",
@@ -58,24 +154,24 @@
       "score": 5
     },
     {
+      "source": "界面新闻",
+      "priority": 4,
+      "title": "五年电动化变革后，广州车展迎来新课题 | 2026广州车展",
+      "link": "https://www.jiemian.com/article/15385367.html",
+      "summary": "五年前，中国汽车产业需要证明自己能造出超越燃油车的新能源汽车产品。当下的广州车展上，中国汽车产业则要回答车要怎么造、怎么卖、怎么出海，以及怎么不断进步。",
+      "published": "2026-11-27T15:45:46+00:00",
+      "date_text": "2026-11-27 23:45",
+      "freeware_hit": false,
+      "board": "国内时政财经",
+      "score": 3
+    },
+    {
       "source": "Phys.org",
       "priority": 5,
       "title": "The faintest supernova ever observed refuses to go out, staying visible for nearly a year",
       "link": "https://phys.org/news/2026-11-faintest-supernova-staying-visible-year.html",
       "summary": "An international team of astronomers, including Paul Groot of Radboud University, has discovered that a supernova explosion does not always have to be extremely bright. The team has identified the faintest supernova observed to date. It rem",
       "published": "2026-11-27T15:40:27+00:00",
-      "date_text": "2026-11-27 23:40",
-      "freeware_hit": false,
-      "board": "其他科技创新",
-      "score": 6
-    },
-    {
-      "source": "Phys.org",
-      "priority": 5,
-      "title": "Brazil loses up to 75 days of rainy season as extreme heat threatens food production",
-      "link": "https://phys.org/news/2026-11-brazil-days-rainy-season-extreme.html",
-      "summary": "Parts of Brazil have lost up to 75 days of their rainy season over the past three decades, while extreme heat is becoming increasingly common across millions of hectares of farmland, according to new research involving The University of Man",
-      "published": "2026-11-27T15:40:11+00:00",
       "date_text": "2026-11-27 23:40",
       "freeware_hit": false,
       "board": "其他科技创新",
@@ -106,52 +202,16 @@
       "score": 3
     },
     {
-      "source": "Phys.org",
-      "priority": 5,
-      "title": "3D modeling questions Viking 'fast fashion'",
-      "link": "https://phys.org/news/2026-11-3d-viking-fast-fashion.html",
-      "summary": "High-resolution 3D modeling of Viking brooches and the molds used to make them identifies surprisingly few matches between them, indicating the brooches were not mass-produced, as previously thought, but instead made by individual, creative",
-      "published": "2026-11-27T15:20:17+00:00",
-      "date_text": "2026-11-27 23:20",
+      "source": "CNBC",
+      "priority": 3,
+      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+      "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "summary": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
+      "published": "2026-11-27T15:27:11+00:00",
+      "date_text": "2026-11-27 23:27",
       "freeware_hit": false,
-      "board": "其他科技创新",
-      "score": 6
-    },
-    {
-      "source": "Phys.org",
-      "priority": 5,
-      "title": "Raman spectroscopy meets the sugar shack",
-      "link": "https://phys.org/news/2026-11-raman-spectroscopy-sugar-shack.html",
-      "summary": "Tasting 250 maple syrup samples a day for six months can tire the palate of even the best-trained taster. But that's the job of the inspectors who sample about half of the 400,000 barrels graded every year by the Producteurs et productrices",
-      "published": "2026-11-27T15:20:02+00:00",
-      "date_text": "2026-11-27 23:20",
-      "freeware_hit": false,
-      "board": "其他科技创新",
-      "score": 4
-    },
-    {
-      "source": "Tech.eu",
-      "priority": 4,
-      "title": "Belgian cyber insurance startup Inqase raises €1M",
-      "link": "https://tech.eu/2026/11/27/belgian-cyber-insurance-startup-inqase-raises-eur1m/",
-      "summary": "Belgian cyber insurance startup Inqase has raised €1 million in a funding round, it said today. Inqase provides cyber insurance for SMEs, with its offering spanning insurance, with continuous risk mon...",
-      "published": "2026-11-27T15:20:00+00:00",
-      "date_text": "2026-11-27 23:20",
-      "freeware_hit": false,
-      "board": "创投风向",
-      "score": 9
-    },
-    {
-      "source": "Tech.eu",
-      "priority": 4,
-      "title": "Europe's tech ecosystem demands decisive action on Ukraine, EU proposes €50BN equity fund, and Pliant secures over €200M",
-      "link": "https://tech.eu/2026/11/27/europe-s-tech-ecosystem-demands-decisive-action-on-ukraine-eu-proposes-50bn-equity-fund-and-pliant-secures-over-200m/",
-      "summary": "This week, we tracked more than 60 tech funding deals worth over €559 million and over 5 exits, M&A transactions, rumours, and related news stories across Europe.Want to stay in the know? If email...",
-      "published": "2026-11-27T15:18:28+00:00",
-      "date_text": "2026-11-27 23:18",
-      "freeware_hit": false,
-      "board": "创投风向",
-      "score": 7
+      "board": "国际时政财经",
+      "score": 10
     },
     {
       "source": "CNBC",
@@ -202,30 +262,6 @@
       "score": 3
     },
     {
-      "source": "界面新闻",
-      "priority": 4,
-      "title": "交通运输部：推动交通运输数智化、绿色化、标准化、国际化发展",
-      "link": "https://www.jiemian.com/article/15385459.html",
-      "summary": "交通运输部部长刘伟主持召开部务会，研究部署交通运输促进服务业扩能提质工作，审议《交通运输突发事件应急预案管理办法》《铁路专用设备制造企业失信管理办法》《铁路建设工程质量检测管理办法》。会议强调，要以交通运输高质量发展促进服务业优质高效发展，完善全链条、一体化的货物运输服务系统，健全高品质、多层次的旅客出行服务体系，推动交通运输数智化、绿色化、标准化、国际化发展，为加快建设现代化产业体系提供有力交通运输保障。会议强调，要加强交通运输突发事件应急预案体系建设，规范应急预案管理，增",
-      "published": "2026-11-27T15:04:57+00:00",
-      "date_text": "2026-11-27 23:04",
-      "freeware_hit": false,
-      "board": "国内时政财经",
-      "score": 3
-    },
-    {
-      "source": "界面新闻",
-      "priority": 4,
-      "title": "国内商品期市夜盘收盘多数上涨，化工品涨幅居前",
-      "link": "https://www.jiemian.com/article/15385456.html",
-      "summary": "CZCE纯碱涨1.68%；黑色系全部上涨，DCE铁矿石涨1.45%；油脂油料多数上涨，DCE豆二涨1.29%；非金属建材全部上涨，CZCE玻璃涨0.68%；农副产品全部上涨，DCE玉米淀粉涨0.45%；能源品跌幅居前，INE低硫燃料油跌1.94%。",
-      "published": "2026-11-27T15:03:02+00:00",
-      "date_text": "2026-11-27 23:03",
-      "freeware_hit": false,
-      "board": "国内时政财经",
-      "score": 3
-    },
-    {
       "source": "InfoQ 中文",
       "priority": 4,
       "title": "给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打",
@@ -248,18 +284,6 @@
       "freeware_hit": false,
       "board": "",
       "score": 3
-    },
-    {
-      "source": "CNBC",
-      "priority": 3,
-      "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-      "link": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "summary": "SAP is reportedly considering cutting 10,000 jobs as it reshapes its software business around AI.",
-      "published": "2026-11-27T14:52:40+00:00",
-      "date_text": "2026-11-27 22:52",
-      "freeware_hit": false,
-      "board": "国际时政财经",
-      "score": 6
     },
     {
       "source": "中国新闻网",
@@ -296,30 +320,6 @@
       "freeware_hit": false,
       "board": "",
       "score": 5
-    },
-    {
-      "source": "Tech.eu",
-      "priority": 4,
-      "title": "Cutting the cord: How Willo is taking wireless power into the third dimension",
-      "link": "https://tech.eu/2026/11/27/cutting-the-cord-how-willo-is-taking-wireless-power-into-the-third-dimension/",
-      "summary": "What if robots could charge while moving, without needing to align with a charging pad or plug into a cable? Or you could simply walk into a room and have your laptop or mobile phone start charging au...",
-      "published": "2026-11-27T14:14:25+00:00",
-      "date_text": "2026-11-27 22:14",
-      "freeware_hit": false,
-      "board": "创投风向",
-      "score": 4
-    },
-    {
-      "source": "CNBC",
-      "priority": 3,
-      "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-      "link": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-      "summary": "EU leaders failed to break a deadlock over the bloc’s budget, with talks set to resume in December as a key deadline looms.",
-      "published": "2026-11-27T14:12:55+00:00",
-      "date_text": "2026-11-27 22:12",
-      "freeware_hit": false,
-      "board": "国际时政财经",
-      "score": 6
     },
     {
       "source": "量子位",
@@ -386,21 +386,9 @@
       "priority": 3,
       "title": "US Air Force's cloud computing platform hacked",
       "link": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-      "summary": "Article URL: https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163 Comments URL: https://news.ycombinator.com/item?id=50666375 Points: 127 # Comments: 68",
+      "summary": "Article URL: https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163 Comments URL: https://news.ycombinator.com/item?id=50666375 Points: 159 # Comments: 88",
       "published": "2026-11-27T12:54:11+00:00",
       "date_text": "2026-11-27 20:54",
-      "freeware_hit": false,
-      "board": "",
-      "score": 3
-    },
-    {
-      "source": "Techmeme",
-      "priority": 2,
-      "title": "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications (Reuters)",
-      "link": "https://www.techmeme.com/261127/p4#a261127p4",
-      "summary": "Reuters : Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications Hackers have breached the US Air Force's flagship cloud computing pla",
-      "published": "2026-11-27T12:10:01+00:00",
-      "date_text": "2026-11-27 20:10",
       "freeware_hit": false,
       "board": "",
       "score": 3
@@ -418,18 +406,6 @@
       "score": 3
     },
     {
-      "source": "Tech.eu",
-      "priority": 4,
-      "title": "Beyond the taboo: Polari Labs brings biotech innovation to anorectal health",
-      "link": "https://tech.eu/2026/11/27/beyond-the-taboo-polari-labs-brings-biotech-innovation-to-anorectal-health/",
-      "summary": "London-based biotech and sexual wellness startup Polari Labs has raised funding. Founded in 2023, the company develops science-led consumer products for anorectal health, an area historically underser...",
-      "published": "2026-11-27T11:27:00+00:00",
-      "date_text": "2026-11-27 19:27",
-      "freeware_hit": false,
-      "board": "创投风向",
-      "score": 5
-    },
-    {
       "source": "量子位",
       "priority": 2,
       "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
@@ -440,18 +416,6 @@
       "freeware_hit": false,
       "board": "",
       "score": 3
-    },
-    {
-      "source": "Tech.eu",
-      "priority": 4,
-      "title": "Papa John’s pizza order first UK cardless payment by AI agent",
-      "link": "https://tech.eu/2026/11/27/papa-johns-pizza-order-first-uk-cardless-payment-by-ai-agent/",
-      "summary": "An AI agent has paid for Papa John’s pizzas directly from a customer’s bank account via cardless payment technology in a trial, which the tech provider says is the first of its kind. TrueLayer, the op...",
-      "published": "2026-11-27T11:00:00+00:00",
-      "date_text": "2026-11-27 19:00",
-      "freeware_hit": false,
-      "board": "创投风向",
-      "score": 9
     },
     {
       "source": "Sifted",
@@ -574,6 +538,30 @@
       "score": 4
     },
     {
+      "source": "创业邦",
+      "priority": 4,
+      "title": "易烊千玺代言品牌被限消",
+      "link": "https://www.cyzone.cn/article/855348.html",
+      "summary": "天眼查法律诉讼信息显示，近日，九号科技有限公司及其法定代表人张珍源新增一则限制消费令，执行法院为临泉县人民法院。案件流程信息显示，此前，该公司已被执行3万余元人民币。 该公司成立于2018年9月，注册资本14亿元人民币，经营范围包括摩托车及零配件批发、摩托车及零配件零售、摩托车及零部件研发等，由纳恩博（北京）科技有限公司、九号（海南）控股集团有限公司共同持股。公开资料显示，九号公司宣布易烊千玺成为旗下Ninebot九号品牌全球代言人。",
+      "published": "2026-11-27T03:20:45+00:00",
+      "date_text": "2026-11-27 11:20",
+      "freeware_hit": false,
+      "board": "创投风向",
+      "score": 3
+    },
+    {
+      "source": "创业邦",
+      "priority": 4,
+      "title": "入境游客住得更久也更贵：住宿业从床位竞争转向体验供给",
+      "link": "https://www.cyzone.cn/article/855347.html",
+      "summary": "",
+      "published": "2026-11-27T02:34:15+00:00",
+      "date_text": "2026-11-27 10:34",
+      "freeware_hit": false,
+      "board": "创投风向",
+      "score": 3
+    },
+    {
       "source": "TechCrunch AI",
       "priority": 1,
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -596,30 +584,6 @@
       "freeware_hit": false,
       "board": "",
       "score": 7
-    },
-    {
-      "source": "The Decoder",
-      "priority": 3,
-      "title": "GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error",
-      "link": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/",
-      "summary": "OpenAI says a billing bug gave GPT-6.2 users incorrect discounts. After the fix, Astra and Sol users hit their limits 40 and 25 percent faster than last week. As an apology, subscribers get an extra reset, and business users get free Fast M",
-      "published": "2026-11-26T17:28:56+00:00",
-      "date_text": "2026-11-27 01:28",
-      "freeware_hit": true,
-      "board": "",
-      "score": 11
-    },
-    {
-      "source": "The Decoder",
-      "priority": 3,
-      "title": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead",
-      "link": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/",
-      "summary": "Chinese AI companies Z.AI and Moonshot AI have to delay their next flagship models and are looking for new sources of training data. The article After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Go",
-      "published": "2026-11-26T15:45:08+00:00",
-      "date_text": "2026-11-26 23:45",
-      "freeware_hit": false,
-      "board": "",
-      "score": 10
     },
     {
       "source": "NPR World",
@@ -658,15 +622,15 @@
       "score": 3
     },
     {
-      "source": "The Verge AI",
-      "priority": 1,
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of ",
-      "published": "2026-11-26T09:54:40+00:00",
-      "date_text": "2026-11-26 17:54",
+      "source": "Sifted",
+      "priority": 4,
+      "title": "Introducing the Skinner-Shah Award for Journalism",
+      "link": "https://sifted.eu/articles/the-skinner-shah-award-for-journalism/",
+      "summary": "",
+      "published": "2026-11-26T12:00:10+00:00",
+      "date_text": "2026-11-26 20:00",
       "freeware_hit": false,
-      "board": "",
+      "board": "创投风向",
       "score": 3
     },
     {
@@ -694,6 +658,30 @@
       "score": 7
     },
     {
+      "source": "创业邦",
+      "priority": 4,
+      "title": "胡海泉名下关联58家企业",
+      "link": "https://www.cyzone.cn/article/855174.html",
+      "summary": "近日，有传言称，胡海泉找自媒体账号“全能的野人”诉苦，“自曝炒股亏近1亿元，短短几个月亏掉了职业生涯攒下的80%家产”。对此，胡海泉回应称，并未听过上述自媒体人士其还强调，自己平时并不炒股票。#胡海泉辟谣炒股亏了近1个亿# 胡海泉为内地歌手、音乐制作人，作品包括《奔跑》《深呼吸》《冷酷到底》等。除此之外，胡海泉还跨界涉足创投。据证券时报，由胡海泉创立的海泉基金，主要专注于人工智能、消费升级、医疗、文化等领域的投资，包括睿米科技、太火鸟、铜师傅、拓牛、音乐餐厅“胡桃里”，手术机",
+      "published": "2026-11-26T06:36:41+00:00",
+      "date_text": "2026-11-26 14:36",
+      "freeware_hit": false,
+      "board": "创投风向",
+      "score": 3
+    },
+    {
+      "source": "创业邦",
+      "priority": 4,
+      "title": "中国商飞等在上海成立私募投资基金 出资额20亿",
+      "link": "https://www.cyzone.cn/article/855173.html",
+      "summary": "天眼查App显示，近日，商飞私募投资基金（上海）合伙企业（有限合伙）成立，执行事务合伙人为商飞私募基金管理（上海）有限责任公司，出资额20亿元人民币，经营范围为以私募基金从事股权投资、投资管理、资产管理等活动。合伙人信息显示，该基金由中国商飞旗下商飞资本有限公司、建信信托有限责任公司、国开科技创业投资有限责任公司、上海浦东引领区投资中心（有限合伙）、上海国盛（集团）有限公司、商飞私募基金管理（上海）有限责任公司共同出资。",
+      "published": "2026-11-26T03:50:33+00:00",
+      "date_text": "2026-11-26 11:50",
+      "freeware_hit": false,
+      "board": "创投风向",
+      "score": 3
+    },
+    {
       "source": "TechCrunch AI",
       "priority": 1,
       "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
@@ -716,6 +704,18 @@
       "freeware_hit": false,
       "board": "",
       "score": 4
+    },
+    {
+      "source": "The Verge AI",
+      "priority": 1,
+      "title": "Has vibe coding made open source the new normal for synths?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now",
+      "published": "2026-11-25T13:00:00+00:00",
+      "date_text": "2026-11-25 21:00",
+      "freeware_hit": true,
+      "board": "",
+      "score": 9
     },
     {
       "source": "OpenAI News",
