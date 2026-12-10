@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科技前沿简报 · 2026-12-10</title>
+<style>:root{
+  --ink:#15181d; --ink-soft:#4a5158; --ink-faint:#8b929b;
+  --bg:#fdfcfa; --card:#ffffff; --line:#e8e6e1; --accent:#0f69c4;
+  --quote-bg:#f5f3ef; --chip-bg:#f0eee9; --mark:#fff3c4;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#e8eaed; --ink-soft:#b0b6bd; --ink-faint:#7b8189;
+    --bg:#14161a; --card:#1b1e23; --line:#2b2f36; --accent:#63a8ff;
+    --quote-bg:#1e2228; --chip-bg:#242830; --mark:#4a3d10;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:17px; line-height:1.95; letter-spacing:.01em;
+  text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:780px; margin:0 auto; padding:64px 32px 120px}
+h1{
+  font-size:30px; line-height:1.35; margin:0 0 26px; letter-spacing:-.01em;
+  font-weight:700; padding-bottom:22px; border-bottom:2px solid var(--ink);
+}
+h2{
+  font-size:22px; line-height:1.4; margin:64px 0 22px; font-weight:700;
+  padding-left:15px; border-left:4px solid var(--accent); letter-spacing:.01em;
+}
+h3{
+  font-size:18px; line-height:1.55; margin:34px 0 8px; font-weight:650;
+  color:var(--ink);
+}
+p{margin:10px 0; text-align:justify}
+ul{list-style:none; margin:8px 0 4px; padding:0}
+li{
+  position:relative; margin:9px 0; padding-left:20px;
+  text-align:justify; color:var(--ink-soft);
+}
+li::before{
+  content:""; position:absolute; left:2px; top:.72em;
+  width:7px; height:2px; background:var(--ink-faint); border-radius:2px;
+}
+li strong{color:var(--ink); font-weight:650}
+.src{
+  margin:9px 0 0; font-size:14px; color:var(--ink-faint); text-align:left;
+}
+.src a{
+  display:inline-block; margin-left:2px; padding:2px 11px;
+  background:var(--chip-bg); border-radius:999px;
+  color:var(--ink-soft); text-decoration:none; font-size:13.5px;
+  transition:background .15s ease,color .15s ease;
+}
+.src a:hover{background:var(--accent); color:#fff}
+blockquote{
+  margin:26px 0; padding:15px 18px; background:var(--quote-bg);
+  border-radius:8px; font-size:14.5px; line-height:1.8; color:var(--ink-soft);
+}
+blockquote p{margin:3px 0; text-align:left}
+blockquote strong{color:var(--ink-soft)}
+hr{border:none; height:1px; background:var(--line); margin:52px 0}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--accent)}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.88em;
+  background:var(--chip-bg); padding:1.5px 6px; border-radius:4px;
+}
+strong{font-weight:650}
+@media (max-width:640px){
+  .wrap{padding:36px 20px 80px}
+  body{font-size:16.5px; line-height:1.9}
+  h1{font-size:25px} h2{font-size:20px; margin-top:44px}
+}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>科技前沿简报 · 2026-12-10</h1>
+  <blockquote><p>生成时间：2026-12-10 10:23（北京时间）　｜　信源：25/29 个可用　｜　素材：原始 335 条 → 去重后 60 条　｜　编译模型：gemini / gemini-3.6-flash　｜　Temperature 0.1</p></blockquote>
+  <h2>一、大模型与人工智能</h2>
+  <h3>1. OpenAI 部署 ChatGPT 暴力干预机制与 Dots 智能体测试</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 针对带有暴力倾向的对话推出新型防护干预措施，包含自动在聊天中警告、终止对话和限制账号访问，并同时对一小部分用户测试 Dots 智能体代表用户拨打外呼电话的功能。</li>
+    <li><strong>为什么重要</strong>：提供了针对高风险对话的实时介入机制，并扩展了 AI 智能体跨电话网络的自主交互能力。</li>
+    <li><strong>原文</strong>：<a href="https://www.techmeme.com/261209/p52#a261209p52" target="_blank" rel="noopener noreferrer">Techmeme</a></li>
+  </ul>
+  <h3>2. 昆仑万维发布 SkyAudio 声音一体化模型</h3>
+  <ul>
+    <li><strong>做了什么</strong>：昆仑万维发布全音频一体化模型 SkyAudio。</li>
+    <li><strong>为什么重要</strong>：进一步拓展了生成式 AI 在全音频领域的统一建模与生成能力。</li>
+    <li><strong>原文</strong>：<a href="https://sspai.com/post/120288" target="_blank" rel="noopener noreferrer">少数派</a></li>
+  </ul>
+  <h3>3. OpenAI 披露内部模型推理性能实现翻倍提升</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 训练了一款内部 AI 模型，在流体力学、结构力学和机器人技术的仿真中自主优化工程设计，增加推理计算量后任务平均得分从 0.26 翻倍至 0.52。</li>
+    <li><strong>为什么重要</strong>：验证了基于算力驱动的推理延展可直接转化为物理仿真和工程设计领域的表现提升。</li>
+    <li><strong>原文</strong>：<a href="https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/" target="_blank" rel="noopener noreferrer">The Decoder</a></li>
+  </ul>
+  <h3>4. Google 展示 Gemini 4 Carbon 模型的自我练习能力</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Epoch AI 评估显示 Gemini 4 Carbon 在桌游《Earthborne Rangers》中经历 8 轮自我练习后额外完成 7.2 个目标，达成人类练习增效水平的 80%。</li>
+    <li><strong>为什么重要</strong>：证明大语言模型可以通过自主练习与交互试错持续提升复杂规则游戏的决策表现。</li>
+    <li><strong>原文</strong>：<a href="https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/" target="_blank" rel="noopener noreferrer">The Decoder</a></li>
+  </ul>
+  <h3>5. OpenAI 的 textGrain 水印检测工具可靠性不足</h3>
+  <ul>
+    <li><strong>做了什么</strong>：研究表明 OpenAI 的 textGrain 水印检测工具对未修改的 GPT-5.4 文本检测率为 90%，但删除 20% 词汇检测率即降至 47%，替换 6% 同义词检测率降至 80%。</li>
+    <li><strong>为什么重要</strong>：揭示了现有生成式文本水印技术对常规文本编辑的抵抗力仍较弱。</li>
+    <li><strong>原文</strong>：<a href="https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/" target="_blank" rel="noopener noreferrer">The Decoder</a></li>
+  </ul>
+  <h3>6. Niantic Spatial 推出现实世界 3D 建模 AI 模型 Vega</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Niantic Spatial 发布 AI 模型 Vega，能够通过照片与传感器数据生成真实世界的 3D 地图。</li>
+    <li><strong>为什么重要</strong>：显著提高了结合空间数据生成高精度物理世界三维重建的速度。</li>
+    <li><strong>原文</strong>：<a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/" target="_blank" rel="noopener noreferrer">MIT Tech Review</a></li>
+  </ul>
+  <h2>二、AI 智能体与自动化</h2>
+  <h3>1. Google 全球上线 Gemini 企业级 AI 智能体与 Minis</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Google 全球上线面向 Workspace 及 Slack 等外部服务的 Gemini 智能体，支持引入 Claude 与 OpenAI 模型，并推出具备独立公司邮箱的 Minis 作为 AI 团队成员。</li>
+    <li><strong>为什么重要</strong>：打通了跨厂商大模型的混合调用，将智能体形式进一步推向具备独立工作身份的协同组件。</li>
+    <li><strong>原文</strong>：<a href="https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/" target="_blank" rel="noopener noreferrer">The Decoder</a></li>
+  </ul>
+  <h3>2. 港大团队实现机器人自我代码修改突破</h3>
+  <ul>
+    <li><strong>做了什么</strong>：香港大学罗平团队开发出具备自我修改代码能力的机器人系统，成功率提升近 40%。</li>
+    <li><strong>为什么重要</strong>：提高了具体物理设备通过自我编程来适应动态环境的能力。</li>
+    <li><strong>原文</strong>：<a href="https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">InfoQ 中文</a></li>
+  </ul>
+  <h3>3. 马自达与 OpenAI 合作在 Astra 平台探究汽车设计智能体</h3>
+  <ul>
+    <li><strong>做了什么</strong>：马自达与 OpenAI 展开合作，使用 Astra 平台及智能体在仿真环境中测试碰撞部件与优化空气动力学。</li>
+    <li><strong>为什么重要</strong>：将大模型智能体应用于汽车工业制造前的复杂仿真计算与设计流程。</li>
+    <li><strong>原文</strong>：<a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener noreferrer">OpenAI News</a></li>
+  </ul>
+  <h2>三、开发者福利与免费资源</h2>
+  <h3>1. Google 宣布 Google AI Ultra 订阅可直接接入外部 AI 编程智能体</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Google 允许用户在 Amp Code、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 以及 Pi 等编程智能体中直接调用 Gemini 4 模型。</li>
+    <li><strong>为什么重要</strong>：开发者无需购买额外的 API Token 即可在第三方编程助手里直接无缝接入 Gemini 4。</li>
+    <li><strong>原文</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener noreferrer">Google AI Blog</a></li>
+  </ul>
+  <h3>2. OpenRouter 提供多家厂商的大上下文免费模型 API</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenRouter 开放了包含 Meta Muse Ember 1.1（1049K 上下文）、Particle-1（1049K 上下文）、ScaleDown Toolcall（1000K 上下文）、NVIDIA Nemotron 3.5 Super VL（1000K 上下文）、NVIDIA Nemotron 3.5 Lightning（1000K 上下文）及 NVIDIA Nemotron 3 Ultra（1000K 上下文）等多款模型的免费 API 调用。</li>
+    <li><strong>为什么重要</strong>：为开发者提供了长上下文、多模态及工具调用等场景的高额度免费测试接口。</li>
+    <li><strong>原文</strong>：<a href="https://openrouter.ai/meta/muse-ember-1.1" target="_blank" rel="noopener noreferrer">OpenRouter</a></li>
+  </ul>
+  <h2>四、前沿硬科技</h2>
+  <h3>1. Nvidia 延迟提交 10-Q 并披露多项监管调查</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Nvidia 在延期提交的 10-Q 财报中披露，美国 SEC、DOJ 及商务部正在调查涉及 Megaspeed 及中国台湾未具名客户的管制芯片交付问题，警告潜在罚款可能金额巨大。</li>
+    <li><strong>为什么重要</strong>：暴露了高端算力芯片在供应链合规方面面临的监管调查与潜在法律责任风险。</li>
+    <li><strong>原文</strong>：<a href="https://www.techmeme.com/261209/p54#a261209p54" target="_blank" rel="noopener noreferrer">Techmeme</a></li>
+  </ul>
+  <h3>2. Nscale 暂停西弗吉尼亚州 Monarch 计算园区建设</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Nscale Plc 暂停了在西弗吉尼亚州为 Anthropic 建设的 Monarch Compute Campus 数据中心项目，以解决项目融资问题。</li>
+    <li><strong>为什么重要</strong>：显示出用于大型模型训练的超大规模基础设施建设计划面临资金链压力的现实制约。</li>
+    <li><strong>原文</strong>：<a href="https://www.techmeme.com/261209/p53#a261209p53" target="_blank" rel="noopener noreferrer">Techmeme</a></li>
+  </ul>
+  <hr>
+  <blockquote><p>⚠️ 自动校验提示（由脚本生成，非模型输出）：</p><p>- 缺少分类小节：## 五、</p><p>- 缺少分类小节：## 六、</p><p>- 缺少分类小节：## 七、</p><p>- 缺少分类小节：## 八、</p></blockquote>
+  <hr>
+  <h2>附：本次素材来源统计</h2>
+  <ul>
+    <li>界面新闻：5 条</li>
+    <li>Techmeme：5 条</li>
+    <li>The Decoder：5 条</li>
+    <li>Sifted：5 条</li>
+    <li>ScienceDaily：4 条</li>
+    <li>创业邦：4 条</li>
+    <li>中国新闻网：3 条</li>
+    <li>Phys.org：3 条</li>
+    <li>CNBC：3 条</li>
+    <li>NPR World：3 条</li>
+    <li>InfoQ 中文：2 条</li>
+    <li>TechCrunch AI：2 条</li>
+    <li>少数派：2 条</li>
+    <li>Politico：2 条</li>
+    <li>The Verge AI：2 条</li>
+    <li>OpenAI News：2 条</li>
+    <li>MIT Tech Review：2 条</li>
+    <li>Google AI Blog：1 条</li>
+    <li>Ars Technica：1 条</li>
+    <li>Quanta：1 条</li>
+    <li>IEEE Spectrum AI：1 条</li>
+    <li>Science News：1 条</li>
+    <li>量子位：1 条</li>
+    <li>OpenRouter 免费模型：6 个（实时价格接口）</li>
+  </ul>
+  <blockquote><p>抓取窗口：最近 48 小时（福利类 168 小时）｜ 去重阈值 0.82｜ 单源上限 5 条｜ 总量上限 60 条</p><p>原始素材留档：<code>data/raw-2026-12-10.json</code></p></blockquote>
+</div>
+</body>
+</html>
