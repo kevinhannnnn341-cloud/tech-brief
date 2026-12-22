@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科技前沿简报 · 2026-12-22</title>
+<style>:root{
+  --ink:#15181d; --ink-soft:#4a5158; --ink-faint:#8b929b;
+  --bg:#fdfcfa; --card:#ffffff; --line:#e8e6e1; --accent:#0f69c4;
+  --quote-bg:#f5f3ef; --chip-bg:#f0eee9; --mark:#fff3c4;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#e8eaed; --ink-soft:#b0b6bd; --ink-faint:#7b8189;
+    --bg:#14161a; --card:#1b1e23; --line:#2b2f36; --accent:#63a8ff;
+    --quote-bg:#1e2228; --chip-bg:#242830; --mark:#4a3d10;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:17px; line-height:1.95; letter-spacing:.01em;
+  text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:780px; margin:0 auto; padding:64px 32px 120px}
+h1{
+  font-size:30px; line-height:1.35; margin:0 0 26px; letter-spacing:-.01em;
+  font-weight:700; padding-bottom:22px; border-bottom:2px solid var(--ink);
+}
+h2{
+  font-size:22px; line-height:1.4; margin:64px 0 22px; font-weight:700;
+  padding-left:15px; border-left:4px solid var(--accent); letter-spacing:.01em;
+}
+h3{
+  font-size:18px; line-height:1.55; margin:34px 0 8px; font-weight:650;
+  color:var(--ink);
+}
+p{margin:10px 0; text-align:justify}
+ul{list-style:none; margin:8px 0 4px; padding:0}
+li{
+  position:relative; margin:9px 0; padding-left:20px;
+  text-align:justify; color:var(--ink-soft);
+}
+li::before{
+  content:""; position:absolute; left:2px; top:.72em;
+  width:7px; height:2px; background:var(--ink-faint); border-radius:2px;
+}
+li strong{color:var(--ink); font-weight:650}
+.src{
+  margin:9px 0 0; font-size:14px; color:var(--ink-faint); text-align:left;
+}
+.src a{
+  display:inline-block; margin-left:2px; padding:2px 11px;
+  background:var(--chip-bg); border-radius:999px;
+  color:var(--ink-soft); text-decoration:none; font-size:13.5px;
+  transition:background .15s ease,color .15s ease;
+}
+.src a:hover{background:var(--accent); color:#fff}
+blockquote{
+  margin:26px 0; padding:15px 18px; background:var(--quote-bg);
+  border-radius:8px; font-size:14.5px; line-height:1.8; color:var(--ink-soft);
+}
+blockquote p{margin:3px 0; text-align:left}
+blockquote strong{color:var(--ink-soft)}
+hr{border:none; height:1px; background:var(--line); margin:52px 0}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--accent)}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.88em;
+  background:var(--chip-bg); padding:1.5px 6px; border-radius:4px;
+}
+strong{font-weight:650}
+@media (max-width:640px){
+  .wrap{padding:36px 20px 80px}
+  body{font-size:16.5px; line-height:1.9}
+  h1{font-size:25px} h2{font-size:20px; margin-top:44px}
+}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>科技前沿简报 · 2026-12-22</h1>
+  <blockquote><p>生成时间：2026-12-22 09:44（北京时间）　｜　信源：25/29 个可用　｜　素材：原始 287 条 → 去重后 60 条　｜　编译模型：gemini / gemini-3.1-flash-lite　｜　Temperature 0.1</p></blockquote>
+  <h2>一、大模型与人工智能</h2>
+  <h3>1. Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Anthropic 发布了 Claude Opus 5.6 和 Sonnet 5.6 模型，增强了计算机使用能力与空间推理能力，Sonnet 5.6 现已成为免费用户默认模型。</li>
+    <li><strong>为什么重要</strong>：新模型在代理编码任务上表现优于前代，且保持原有 Token 价格不变。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>2. OpenAI 发布 GPT-6.2 Cyber 模型</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 在 Daybreak 平台推出 GPT-6.2 Cyber 模型，专用于漏洞研究与二进制逆向工程。</li>
+    <li><strong>为什么重要</strong>：该模型旨在帮助网络安全专业人员更快速地修补系统漏洞。</li>
+  </ul>
+  <p class="src">原文：<a href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener noreferrer">OpenAI News</a></p>
+  <h3>3. OpenAI 推出 Voyager 计划</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 推出 Voyager 计划，旨在为企业和研究人员提供前沿 AI 能力的访问权限。</li>
+    <li><strong>为什么重要</strong>：该计划旨在解决长期存在的复杂技术问题。</li>
+  </ul>
+  <p class="src">原文：<a href="https://openai.com/index/voyager" target="_blank" rel="noopener noreferrer">OpenAI News</a></p>
+  <h3>4. OpenAI 的 GPT-Ada 解决长期研究难题</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenAI 的 GPT-Ada 模型在 48 小时内独立构建了一个扑克机器人，并解决了研究人员 Noam Brown 多年未能攻克的优化问题。</li>
+    <li><strong>为什么重要</strong>：该模型在无限注德州扑克领域表现出极高的推理能力。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>5. Anthropic 开源 Rattle 编程语言</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Anthropic 开源了新编程语言 Rattle，目标性能比 Rust 快 10 倍。</li>
+    <li><strong>为什么重要</strong>：该语言旨在改变现有代码编写范式。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">InfoQ 中文</a></p>
+  <h2>二、AI 智能体与自动化</h2>
+  <h3>1. Amazon 与 Instinct 达成 AI 购物合作</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Amazon 允许第三方 AI 智能体 Instinct 访问其平台，将其商品列表纳入产品推荐。</li>
+    <li><strong>为什么重要</strong>：这是 Amazon 首次批准外部 AI 智能体接入其购物系统。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration" target="_blank" rel="noopener noreferrer">The Verge AI</a></p>
+  <h3>2. Google 发布 Antigravity 应用</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Google 发布了用于管理 AI 编程智能体的 Antigravity 应用，支持 Android 和 iOS 平台。</li>
+    <li><strong>为什么重要</strong>：该应用目前在欧洲经济区、英国和瑞士不可用。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.techmeme.com/261221/p47#a261221p47" target="_blank" rel="noopener noreferrer">Techmeme</a></p>
+  <h2>三、开发者福利与免费资源</h2>
+  <h3>1. OpenRouter 免费模型清单</h3>
+  <ul>
+    <li><strong>做了什么</strong>：OpenRouter 提供以下模型免费 API 调用（Prompt 价格为 0）：</li>
+    <li>prime-intellect/intellect-4 (1049K 上下文)：<a href="https://openrouter.ai/prime-intellect/intellect-4" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li>~z-ai/glm-latest (1049K 上下文)：<a href="https://openrouter.ai/~z-ai/glm-latest" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li>z-ai/glm-5.3 (1049K 上下文)：<a href="https://openrouter.ai/z-ai/glm-5.3" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li>scaledown/toolcall (1000K 上下文)：<a href="https://openrouter.ai/scaledown/toolcall" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li>nvidia/nemotron-3.5-super-vl (1000K 上下文)：<a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li>nvidia/nemotron-3.5-lightning (1000K 上下文)：<a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning" target="_blank" rel="noopener noreferrer">链接</a></li>
+  </ul>
+  <h3>2. 紫东太初开源 4B 具身智能模型</h3>
+  <ul>
+    <li><strong>做了什么</strong>：紫东太初开源了 4B 参数的具身智能模型。</li>
+    <li><strong>为什么重要</strong>：该模型聚焦于物理世界感知和本体控制，实现了参数减半但能力提升。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/12/518393.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h2>四、前沿硬科技</h2>
+  <h3>1. vLLM 社区进展</h3>
+  <ul>
+    <li><strong>做了什么</strong>：vLLM 项目在 GitHub 获得超过 9.6 万星标，支持 23 款新模型 Day 0 适配，昇腾已成为核心共建方。</li>
+    <li><strong>为什么重要</strong>：显示了高性能推理框架在国产算力适配上的进展。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/12/518337.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h2>五、其他科技创新</h2>
+  <h3>1. 聚酯化学回收新方法</h3>
+  <ul>
+    <li><strong>做了什么</strong>：研究人员开发出一种利用钛催化剂和醇类将聚酯（如 PET 瓶和衣物）分解为可重复使用化学品的高效方法。</li>
+    <li><strong>为什么重要</strong>：该方法可用于聚酯的独家化学回收与升级再造。</li>
+  </ul>
+  <p class="src">原文：<a href="https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html" target="_blank" rel="noopener noreferrer">Phys.org</a></p>
+  <h3>2. 肌肉流失与痴呆症风险关联</h3>
+  <ul>
+    <li><strong>做了什么</strong>：研究发现与年龄相关的肌肉流失与痴呆症风险增加 42% 相关。</li>
+    <li><strong>为什么重要</strong>：该发现揭示了大脑健康衰退的潜在预警信号。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.sciencedaily.com/releases/2026/12/261215075926.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a></p>
+  <h3>3. 干燥综合征首个治疗药物</h3>
+  <ul>
+    <li><strong>做了什么</strong>：一种单克隆抗体在临床试验中被证明对干燥综合征有效。</li>
+    <li><strong>为什么重要</strong>：这是该自身免疫性疾病获得的首个治疗方案。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.science.org/content/article/sjögren-s-disease-poorly-understood-autoimmune-condition-gets-its-first-treatment" target="_blank" rel="noopener noreferrer">Science News</a></p>
+  <h2>六、创投与融资风向</h2>
+  <h3>1. Apkudo 完成 1.05 亿美元融资</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Apkudo 完成 1.05 亿美元融资，由日本 MUFG 银行领投。</li>
+    <li><strong>为什么重要</strong>：该公司利用 AI 对二手手机及设备进行分级，用于以旧换新项目。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.techmeme.com/261221/p46#a261221p46" target="_blank" rel="noopener noreferrer">Techmeme</a></p>
+  <h3>2. Desert Ant Labs 完成 2100 万欧元种子轮融资</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Desert Ant Labs 完成 2100 万欧元种子轮融资，由 Plural 和 Relentless 共同领投。</li>
+    <li><strong>为什么重要</strong>：该公司致力于开发可在日常设备上直接运行的高效 AI 模型。</li>
+  </ul>
+  <p class="src">原文：<a href="https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/" target="_blank" rel="noopener noreferrer">Tech.eu</a></p>
+  <h3>3. Clean Slate Clinic 完成 480 万英镑融资</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Clean Slate Clinic 完成 480 万英镑融资，用于扩展居家酒精戒断治疗模式。</li>
+    <li><strong>为什么重要</strong>：该模式将获得英国国家医疗服务体系（NHS）的评估。</li>
+  </ul>
+  <p class="src">原文：<a href="https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/" target="_blank" rel="noopener noreferrer">Tech.eu</a></p>
+  <h3>4. 珠海科技产业集团增资 71 亿元</h3>
+  <ul>
+    <li><strong>做了什么</strong>：珠海科技产业集团注册资本由 500 亿元增至约 571.03 亿元，新增珠海市国资委为股东。</li>
+    <li><strong>为什么重要</strong>：该公司经营范围涵盖人工智能硬件销售及集成电路芯片设计等。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cyzone.cn/article/857961.html" target="_blank" rel="noopener noreferrer">创业邦</a></p>
+  <h2>七、国际时政与财经要闻</h2>
+  <h3>1. 美国国会通过限制芯片出口法案</h3>
+  <ul>
+    <li><strong>做了什么</strong>：美国国会向总统提交了三项芯片出口管制法案，众议院以 331-0 的投票结果通过。</li>
+    <li><strong>为什么重要</strong>：此举是在 Nvidia 发生安全丑闻后采取的行动。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener noreferrer">The Verge AI</a></p>
+  <h3>2. 美国国会禁止预测市场相关合约</h3>
+  <ul>
+    <li><strong>做了什么</strong>：美国国会通过法案，禁止针对恐怖主义、死亡、战争和军事行动的预测市场事件合约。</li>
+    <li><strong>为什么重要</strong>：该法案在众议院通过了语音投票。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html" target="_blank" rel="noopener noreferrer">CNBC</a></p>
+  <h3>3. 纽约州要求 AI 开发者披露训练数据</h3>
+  <ul>
+    <li><strong>做了什么</strong>：纽约州州长签署两项 AI 法案，要求开发者发布训练数据摘要，并强制要求识别 AI 生成内容的元数据。</li>
+    <li><strong>为什么重要</strong>：这是针对 AI 开发透明度的立法要求。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h2>八、国内时政与财经要闻</h2>
+  <h3>1. 中国人民银行开展逆回购操作</h3>
+  <ul>
+    <li><strong>做了什么</strong>：2026 年 12 月 22 日，中国人民银行开展 2470 亿元隔夜逆回购操作。</li>
+    <li><strong>为什么重要</strong>：全额满足了一级交易商需求。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.chinanews.com.cn/cj/2026/12-22/10752712.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></p>
+  <h3>2. 粤港澳大湾区机场群客流数据</h3>
+  <ul>
+    <li><strong>做了什么</strong>：广州白云国际机场旅客吞吐量突破 8358.3 万人次，大湾区机场群年旅客吞吐量突破 2 亿人次。</li>
+    <li><strong>为什么重要</strong>：显示了区域航空枢纽的客流增长情况。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.chinanews.com.cn/dwq/2026/12-22/10752714.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></p>
+  <hr>
+  <h2>附：本次素材来源统计</h2>
+  <ul>
+    <li>Phys.org：5 条</li>
+    <li>CNBC：5 条</li>
+    <li>The Decoder：5 条</li>
+    <li>Tech.eu：5 条</li>
+    <li>中国新闻网：4 条</li>
+    <li>界面新闻：4 条</li>
+    <li>量子位：4 条</li>
+    <li>The Verge AI：3 条</li>
+    <li>InfoQ 中文：3 条</li>
+    <li>TechCrunch AI：3 条</li>
+    <li>NPR World：3 条</li>
+    <li>Sifted：3 条</li>
+    <li>少数派：2 条</li>
+    <li>Techmeme：2 条</li>
+    <li>OpenAI News：2 条</li>
+    <li>ScienceDaily：2 条</li>
+    <li>Science News：2 条</li>
+    <li>Hacker News (100+ pts)：1 条</li>
+    <li>MIT Tech Review：1 条</li>
+    <li>创业邦：1 条</li>
+    <li>OpenRouter 免费模型：6 个（实时价格接口）</li>
+  </ul>
+  <blockquote><p>抓取窗口：最近 48 小时（福利类 168 小时）｜ 去重阈值 0.82｜ 单源上限 5 条｜ 总量上限 60 条</p><p>原始素材留档：<code>data/raw-2026-12-22.json</code></p></blockquote>
+</div>
+</body>
+</html>
