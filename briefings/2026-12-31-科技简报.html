@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科技前沿简报 · 2026-12-31</title>
+<style>:root{
+  --ink:#15181d; --ink-soft:#4a5158; --ink-faint:#8b929b;
+  --bg:#fdfcfa; --card:#ffffff; --line:#e8e6e1; --accent:#0f69c4;
+  --quote-bg:#f5f3ef; --chip-bg:#f0eee9; --mark:#fff3c4;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#e8eaed; --ink-soft:#b0b6bd; --ink-faint:#7b8189;
+    --bg:#14161a; --card:#1b1e23; --line:#2b2f36; --accent:#63a8ff;
+    --quote-bg:#1e2228; --chip-bg:#242830; --mark:#4a3d10;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:17px; line-height:1.95; letter-spacing:.01em;
+  text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:780px; margin:0 auto; padding:64px 32px 120px}
+h1{
+  font-size:30px; line-height:1.35; margin:0 0 26px; letter-spacing:-.01em;
+  font-weight:700; padding-bottom:22px; border-bottom:2px solid var(--ink);
+}
+h2{
+  font-size:22px; line-height:1.4; margin:64px 0 22px; font-weight:700;
+  padding-left:15px; border-left:4px solid var(--accent); letter-spacing:.01em;
+}
+h3{
+  font-size:18px; line-height:1.55; margin:34px 0 8px; font-weight:650;
+  color:var(--ink);
+}
+p{margin:10px 0; text-align:justify}
+ul{list-style:none; margin:8px 0 4px; padding:0}
+li{
+  position:relative; margin:9px 0; padding-left:20px;
+  text-align:justify; color:var(--ink-soft);
+}
+li::before{
+  content:""; position:absolute; left:2px; top:.72em;
+  width:7px; height:2px; background:var(--ink-faint); border-radius:2px;
+}
+li strong{color:var(--ink); font-weight:650}
+.src{
+  margin:9px 0 0; font-size:14px; color:var(--ink-faint); text-align:left;
+}
+.src a{
+  display:inline-block; margin-left:2px; padding:2px 11px;
+  background:var(--chip-bg); border-radius:999px;
+  color:var(--ink-soft); text-decoration:none; font-size:13.5px;
+  transition:background .15s ease,color .15s ease;
+}
+.src a:hover{background:var(--accent); color:#fff}
+blockquote{
+  margin:26px 0; padding:15px 18px; background:var(--quote-bg);
+  border-radius:8px; font-size:14.5px; line-height:1.8; color:var(--ink-soft);
+}
+blockquote p{margin:3px 0; text-align:left}
+blockquote strong{color:var(--ink-soft)}
+hr{border:none; height:1px; background:var(--line); margin:52px 0}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--accent)}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.88em;
+  background:var(--chip-bg); padding:1.5px 6px; border-radius:4px;
+}
+strong{font-weight:650}
+@media (max-width:640px){
+  .wrap{padding:36px 20px 80px}
+  body{font-size:16.5px; line-height:1.9}
+  h1{font-size:25px} h2{font-size:20px; margin-top:44px}
+}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>科技前沿简报 · 2026-12-31</h1>
+  <blockquote><p>生成时间：2026-12-31 15:08（北京时间）　｜　信源：23/29 个可用　｜　素材：原始 302 条 → 去重后 60 条　｜　编译模型：gemini / gemini-3.1-flash-lite　｜　Temperature 0.1</p></blockquote>
+  <h2>一、大模型与人工智能</h2>
+  <h3>1. Google Gemini 代码泄露事件</h3>
+  <ul>
+    <li><strong>做了什么</strong>：FBI 正在调查针对 Google 的网络攻击，该攻击导致黑客窃取了两个近期发布的 Gemini AI 模型代码。</li>
+    <li><strong>为什么重要</strong>：涉及核心 AI 模型资产的安全性，影响尚不明确。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener noreferrer">The Verge AI</a></p>
+  <h3>2. Bytedance 发布 SeedWorld</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Bytedance 推出可编程世界模型 SeedWorld，支持生成包含物理属性、长期记忆和声音的 4D 交互世界。</li>
+    <li><strong>为什么重要</strong>：该模型允许用户通过鼠标、键盘或语音指令控制场景中的相机、物体和事件。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>3. Alibaba 发布 Qwen-Image-3.5</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Alibaba ATH 发布图像生成与编辑模型 Qwen-Image-3.5，支持在多次编辑中保持图像细节，并可合并最多 10 张参考图。</li>
+    <li><strong>为什么重要</strong>：提升了 AI 图像编辑的连贯性与多图融合能力。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>4. Anthropic 遭集体诉讼</h3>
+  <ul>
+    <li><strong>做了什么</strong>：Anthropic 因 Claude Desktop 的隐私问题面临集体诉讼。</li>
+    <li><strong>为什么重要</strong>：涉及用户隐私合规性，法律风险尚待评估。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.hallattorneys.com/dockets/anthropic" target="_blank" rel="noopener noreferrer">Hacker News</a></p>
+  <h3>5. NEJM AI 调整同行评审流程</h3>
+  <ul>
+    <li><strong>做了什么</strong>：医学期刊 NEJM AI 宣布自 2027 年起，将 AI 辅助编辑检查作为同行评审的标准流程，并将外部评审人数从两人减至一人。</li>
+    <li><strong>为什么重要</strong>：旨在应对投稿量激增导致的评审资源短缺问题。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h2>二、AI 智能体与自动化</h2>
+  <h3>1. 韩国发布 AI 电话挂断指南</h3>
+  <ul>
+    <li><strong>做了什么</strong>：韩国政府发布紧急指南，允许政府雇员在接到 AI 智能体拨打的电话时挂断。</li>
+    <li><strong>为什么重要</strong>：应对 AI 自动拨号应用使用量在两个月内增长约 50 倍至 117 万人的现状。</li>
+  </ul>
+  <p class="src">原文：<a href="https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/" target="_blank" rel="noopener noreferrer">The Decoder</a></p>
+  <h3>2. 威云创达支持 MAGI-2 本地部署</h3>
+  <ul>
+    <li><strong>做了什么</strong>：威云创达实现对 Sand.ai 新一代模型 MAGI-2 的 Day 0 本地部署支持。</li>
+    <li><strong>为什么重要</strong>：加速了 AI 视频创作技术在生产环境的落地。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/12/520260.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h2>三、开发者福利与免费资源</h2>
+  <h3>1. OpenRouter 免费模型清单</h3>
+  <ul>
+    <li><strong>做了什么</strong>：以下模型在 OpenRouter 提供免费 API 调用（Prompt 价格为 0）：</li>
+    <li><strong>prime-intellect/intellect-4</strong>：上下文 1049K，<a href="https://openrouter.ai/prime-intellect/intellect-4" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li><strong>particle-ai/particle-1</strong>：上下文 1049K，<a href="https://openrouter.ai/particle-ai/particle-1" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li><strong>~z-ai/glm-latest</strong>：上下文 1049K，<a href="https://openrouter.ai/~z-ai/glm-latest" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li><strong>z-ai/glm-5.3</strong>：上下文 1049K，<a href="https://openrouter.ai/z-ai/glm-5.3" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li><strong>scaledown/toolcall</strong>：上下文 1000K，<a href="https://openrouter.ai/scaledown/toolcall" target="_blank" rel="noopener noreferrer">链接</a></li>
+    <li><strong>nvidia/nemotron-3.5-super-vl</strong>：上下文 1000K，<a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl" target="_blank" rel="noopener noreferrer">链接</a></li>
+  </ul>
+  <h2>四、前沿硬科技</h2>
+  <h3>1. 元点机器人量产交付</h3>
+  <ul>
+    <li><strong>做了什么</strong>：乐享科技旗下元点机器人在苏州举行 M1 人形机器人 5000 台量产下线交付仪式。</li>
+    <li><strong>为什么重要</strong>：这是全球首个消费级人形机器人量产交付，并开放了相关量产工厂。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.qbitai.com/2026/12/520116.html" target="_blank" rel="noopener noreferrer">量子位</a></p>
+  <h3>2. 中国 DUV 光刻机产能数据</h3>
+  <ul>
+    <li><strong>做了什么</strong>：SemiAnalysis 数据显示，中国 2026 年仅生产了 5 台浸没式 DUV 光刻机。</li>
+    <li><strong>为什么重要</strong>：反映出中国芯片制造业对外国设备和技术的依赖程度。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.techmeme.com/261231/p3#a261231p3" target="_blank" rel="noopener noreferrer">Techmeme</a></p>
+  <h2>五、其他科技创新</h2>
+  <h3>1. 运动对大脑保护机制</h3>
+  <ul>
+    <li><strong>做了什么</strong>：科学家发现运动能使血液中的微小颗粒富含一种肌肉产生的蛋白质，该蛋白质在动物实验中能保护记忆并预防阿尔茨海默病相关的记忆缺陷。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.sciencedaily.com/releases/2026/12/261219225148.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a></p>
+  <h3>2. 火星生命生存策略</h3>
+  <ul>
+    <li><strong>做了什么</strong>：科学家提出火星生命可能隐藏在表面几毫米之下，通过从空气中获取水分并保持休眠状态生存。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.sciencedaily.com/releases/2026/12/261230080907.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a></p>
+  <h3>3. 草莓叶提取物与帕金森病</h3>
+  <ul>
+    <li><strong>做了什么</strong>：研究发现草莓叶提取物含有丰富的抗氧化多酚，在实验中能改善运动能力并减少与帕金森病相关的神经损伤。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.sciencedaily.com/releases/2026/12/261230080901.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a></p>
+  <h2>六、创投与融资风向</h2>
+  <h3>1. 杭州市医药健康产业集团成立</h3>
+  <ul>
+    <li><strong>做了什么</strong>：杭州市医药健康产业集团有限公司成立，注册资本 30 亿元人民币，由杭州市国有资本投资运营有限公司全资持股。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cyzone.cn/article/859178.html" target="_blank" rel="noopener noreferrer">创业邦</a></p>
+  <h3>2. 聚乳酸材料价格上调</h3>
+  <ul>
+    <li><strong>做了什么</strong>：多家聚乳酸生产企业上调出厂价，每吨涨幅在 500 至 1000 元区间，部分牌号近一个月累计涨幅超 2000 元。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cyzone.cn/article/859179.html" target="_blank" rel="noopener noreferrer">创业邦</a></p>
+  <h2>七、国际时政与财经要闻</h2>
+  <h3>1. 中国制造业 PMI 数据</h3>
+  <ul>
+    <li><strong>做了什么</strong>：中国非制造业 PMI 为 50，较 11 月的 49.7 有所回升，结束了连续两个月的收缩。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html" target="_blank" rel="noopener noreferrer">CNBC</a></p>
+  <h3>2. 加密货币黑客攻击损失</h3>
+  <ul>
+    <li><strong>做了什么</strong>：2026 年加密货币黑客攻击损失增长至 91 亿美元，创历史新高。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html" target="_blank" rel="noopener noreferrer">CNBC</a></p>
+  <h3>3. 美国五角大楼关于中国军力的报告</h3>
+  <ul>
+    <li><strong>做了什么</strong>：五角大楼报告称，中国演练了在冲突中阻止美国军队介入台湾的方案。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html" target="_blank" rel="noopener noreferrer">CNBC</a></p>
+  <h2>八、国内时政与财经要闻</h2>
+  <h3>1. 消费品以旧换新资金下达</h3>
+  <ul>
+    <li><strong>做了什么</strong>：2027 年首批消费品以旧换新资金正式下达。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.jiemian.com/article/15510399.html" target="_blank" rel="noopener noreferrer">界面新闻</a></p>
+  <h3>2. 扫地擦窗机器人购置补贴</h3>
+  <ul>
+    <li><strong>做了什么</strong>：扫地机器人、擦窗机器人纳入购置补贴范围，个人消费者可按售价 15% 申领补助，单件上限 500 元。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.cyzone.cn/article/859181.html" target="_blank" rel="noopener noreferrer">创业邦</a></p>
+  <h3>3. 北京探索保税研发支持政策</h3>
+  <ul>
+    <li><strong>做了什么</strong>：北京提出探索支持高校、科研院所和新型研发机构入区开展保税研发。</li>
+  </ul>
+  <p class="src">原文：<a href="https://www.jiemian.com/article/15510487.html" target="_blank" rel="noopener noreferrer">界面新闻</a></p>
+  <hr>
+  <blockquote><p>⚠️ 自动校验提示（由脚本生成，非模型输出）：</p><p>- 出现未抓取的来源名：Hacker News</p></blockquote>
+  <hr>
+  <h2>附：本次素材来源统计</h2>
+  <ul>
+    <li>界面新闻：5 条</li>
+    <li>CNBC：5 条</li>
+    <li>创业邦：5 条</li>
+    <li>The Decoder：5 条</li>
+    <li>Techmeme：4 条</li>
+    <li>量子位：4 条</li>
+    <li>Phys.org：4 条</li>
+    <li>ScienceDaily：4 条</li>
+    <li>The Verge AI：4 条</li>
+    <li>中国新闻网：3 条</li>
+    <li>TechCrunch AI：3 条</li>
+    <li>Politico：2 条</li>
+    <li>Hacker News (100+ pts)：2 条</li>
+    <li>Sifted：2 条</li>
+    <li>Tech.eu：2 条</li>
+    <li>InfoQ 中文：1 条</li>
+    <li>少数派：1 条</li>
+    <li>NPR World：1 条</li>
+    <li>MIT Tech Review：1 条</li>
+    <li>Science News：1 条</li>
+    <li>Google AI Blog：1 条</li>
+    <li>OpenRouter 免费模型：6 个（实时价格接口）</li>
+  </ul>
+  <blockquote><p>抓取窗口：最近 48 小时（福利类 168 小时）｜ 去重阈值 0.82｜ 单源上限 5 条｜ 总量上限 60 条</p><p>原始素材留档：<code>data/raw-2026-12-31.json</code></p></blockquote>
+</div>
+</body>
+</html>
